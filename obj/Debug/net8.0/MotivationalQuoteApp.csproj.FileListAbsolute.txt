@@ -1,0 +1,14 @@
+/home/faith/MotivationalQuoteApp/bin/Debug/net8.0/MotivationalQuoteApp
+/home/faith/MotivationalQuoteApp/bin/Debug/net8.0/MotivationalQuoteApp.deps.json
+/home/faith/MotivationalQuoteApp/bin/Debug/net8.0/MotivationalQuoteApp.runtimeconfig.json
+/home/faith/MotivationalQuoteApp/bin/Debug/net8.0/MotivationalQuoteApp.dll
+/home/faith/MotivationalQuoteApp/bin/Debug/net8.0/MotivationalQuoteApp.pdb
+/home/faith/MotivationalQuoteApp/obj/Debug/net8.0/MotivationalQuoteApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/faith/MotivationalQuoteApp/obj/Debug/net8.0/MotivationalQuoteApp.AssemblyInfoInputs.cache
+/home/faith/MotivationalQuoteApp/obj/Debug/net8.0/MotivationalQuoteApp.AssemblyInfo.cs
+/home/faith/MotivationalQuoteApp/obj/Debug/net8.0/MotivationalQuoteApp.csproj.CoreCompileInputs.cache
+/home/faith/MotivationalQuoteApp/obj/Debug/net8.0/MotivationalQuoteApp.dll
+/home/faith/MotivationalQuoteApp/obj/Debug/net8.0/refint/MotivationalQuoteApp.dll
+/home/faith/MotivationalQuoteApp/obj/Debug/net8.0/MotivationalQuoteApp.pdb
+/home/faith/MotivationalQuoteApp/obj/Debug/net8.0/MotivationalQuoteApp.genruntimeconfig.cache
+/home/faith/MotivationalQuoteApp/obj/Debug/net8.0/ref/MotivationalQuoteApp.dll
